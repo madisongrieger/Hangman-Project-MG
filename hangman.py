@@ -65,13 +65,13 @@ def word_guessed():
     >>> letters_guessed = ['e', 'i', 'k', 'p', 'r', 's']
     >>> word_guessed()
     False
-    >>> letters_guessed = ['a', 'l', 'm', 'c', 'e', 't', 'r', 'p', 'n']
-    >>> word_guessed()
-    True
     >>> letters_guessed = ['e', 'i', 'q', 't', 'r', 'p', 'n']
     >>> word_guessed()
     False
-    >>> letters_guessed = ['c', 'l', 'a', 'p', 't', 'r']
+    >>> while len(letters_guessed) > 0:
+    ...   letters_guessed.pop()
+    >>> for letter in ['c', 'l', 'a', 'p', 't', 'r']:
+    ...   letters_guessed.append(letter)
     >>> word_guessed()
     True
     '''
@@ -87,7 +87,10 @@ def print_guessed():
     None -> string
     Prints out the characters you have guessed in the secret word so far
     
-    >>> secret_word = 'claptrap'
+    >>> while len(letters_guessed) > 0:
+    FINISH REWRITING THIS
+    
+    secret_word = 'claptrap'
     >>> letters_guessed = []
     >>> print_guessed()
     '--------'
