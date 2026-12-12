@@ -122,6 +122,9 @@ def play_hangman():
     # Actually play the hangman game
     global secret_word
     global letters_guessed
+    #Problem 7 Option 1
+    #get_word() this should open words.txt which will read all of the words in the list and uses random.choice() to pick a word and assign it to secret_word so each game switches words and it does not just have you guess 'claptrap'
+    secret_word = get_word()
     # Put the mistakes_made variable here, since you'll only use it in this function
     mistakes_made = 0
     while not word_guessed() and mistakes_made < MAX_GUESSES:
