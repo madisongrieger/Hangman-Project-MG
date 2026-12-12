@@ -79,7 +79,19 @@ def word_guessed():
 
 def print_guessed():
     '''
+    () -> string
     Prints out the characters you have guessed in the secret word so far
+
+    >>> secret_word = 'alani'
+    >>> letters_guessed = []
+    >>> print_guessed()
+    '_____'
+    >>> letters_guessed = ['a', 'e', 'z']
+    >>> print_guessed()
+    'a_a__'
+    >>> letters_guessed = ['a', 'l', 'n', 'i']
+    print_guesed()
+    'alani'
     '''
     global secret_word
     global letters_guessed
