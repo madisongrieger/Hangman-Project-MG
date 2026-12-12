@@ -109,13 +109,39 @@ def print_guessed():
         else:
             character_list.append('-')
     return "".join(character_list)        
-      
+
 def play_hangman():
+#Pseudocode Problem 6
+#Continually loop while the game is still going
+#Need to print how many guesses are left and what the word looks like with the guesses
+#make sure the letter guessed becomes lowercase 
+#check to see if it was already guessed 
+#if it has tell reader it was, if it has not been add the letter to letters_guessed and see if it is in secret_word
+#if the letter is in secret_word, we will tell the gameplayer good guess, if it is not in secret_word tell gameplayer that it is wrong and add it to mistake_made
+#see if the player won or ran out of guesses
     # Actually play the hangman game
     global secret_word
     global letters_guessed
     # Put the mistakes_made variable here, since you'll only use it in this function
     mistakes_made = 0
+    while not word_guessed() and mistakes_made < MAX_GUESSES:
+        print(MAX_GUESSES - mistakes_made, "amount of guesses left)
+        print(print_guessed())
+        guess = input("Guess a letter:").lower()
+        if guess in letters_guessed:
+            print("Letter already guessed")
+        else:
+            letters_guessed.append(guess)
+            if guess in secret_word:
+                print("Good Guess")
+            else:
+                print("Letter is not the word")
+                mistakes_made += 1
+        if word_guessed():
+            print("You won the game the word was", secret_word)
+        else:
+            print("You ran out of guesses. The word was", secret_word)
+    
     #PROBLEM 2
     #Using len letters quessed would count every letter we guessed right and wrong, but mistakes made should only count wrong guesses not in the secret word without right guesses 
     #PROBLEM 4 
@@ -124,6 +150,4 @@ def play_hangman():
     #string1 = string1.lower()
     # Update secret_word. Don't uncomment this line until you get to Step 8.
     # secret_word  = get_word()
-
-    ####### YOUR CODE HERE ######
     return None
