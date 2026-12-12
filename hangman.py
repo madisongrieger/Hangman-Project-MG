@@ -94,9 +94,12 @@ def play_hangman():
     global letters_guessed
     # Put the mistakes_made variable here, since you'll only use it in this function
     mistakes_made = 0
-    #PROBLEM 2 QUESTION ANSWER
+    #PROBLEM 2
     Using len letters quessed would count every letter we guessed right and wrong, but mistakes made should only count wrong guesses not in the secret word without right guesses 
-
+    #PROBLEM 4 
+    #list1 = ['H', 'e', 'a', 'r']
+    #list1[0] = 'h'
+    #string1 = "".join(list1)
     # Update secret_word. Don't uncomment this line until you get to Step 8.
     # secret_word  = get_word()
 
