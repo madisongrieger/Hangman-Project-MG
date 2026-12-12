@@ -90,11 +90,25 @@ def print_guessed():
     >>> print_guessed()
     'a_a__'
     >>> letters_guessed = ['a', 'l', 'n', 'i']
-    print_guesed()
+    >>> print_guessed()
     'alani'
+    >>> secret_word = 'claptrap'
+    >>> letters_guessed = []
+    >>> print_guessed()
+    '________'
+    >>> letters_guessed = ['a', 'l', 'm', 'c', 'e', 't', 'r', 'p', 'n']
+    >>> print_guessed()
+    'claptrap'
     '''
     global secret_word
     global letters_guessed
+    character_list = []
+    for i in secret_word:
+        if i in letters_guessed:
+            character_list.append(i)
+        else:
+            character_list.append('_')
+    return "".join(character_list)        
     
     ####### YOUR CODE HERE ######
     pass # This tells your code to skip this function; delete it when you
