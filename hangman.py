@@ -88,7 +88,18 @@ def print_guessed():
     Prints out the characters you have guessed in the secret word so far
     
     >>> while len(letters_guessed) > 0:
-    FINISH REWRITING THIS
+    ...    letters_guessed.pop()
+    >>> print_guessed()
+    '________'
+    >>> for letters in ['c', 'a', 'p']:
+    ...    letters_guessed.append(letter)
+    >>> print_guessed()
+    'c-ap--ap'
+    >>> for letter in ['l', 't', 'r']:
+    ...    letters_guessed.append(letter)
+    >>> print_guessed()
+    'claptrap'
+    '''
     
     secret_word = 'claptrap'
     >>> letters_guessed = []
