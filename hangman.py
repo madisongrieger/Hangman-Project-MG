@@ -62,8 +62,8 @@ def word_guessed():
     Returns True if the player has successfully guessed the word,
     and False otherwise.
 
-    >>> letters_guessed - ['e', 'i', 'k', 'p', 'r', 's']
-    >>> words_guessed()
+    >>> letters_guessed = ['e', 'i', 'k', 'p', 'r', 's']
+    >>> word_guessed()
     False
     >>> letters_guessed = ['a', 'l', 'm', 'c', 'e', 't', 'r', 'p', 'n']
     >>> word_guessed()
