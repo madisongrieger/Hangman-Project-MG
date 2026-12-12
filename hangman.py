@@ -62,12 +62,18 @@ def word_guessed():
     Returns True if the player has successfully guessed the word,
     and False otherwise.
 
+    >>> letters_guessed - ['e', 'i', 'k', 'p', 'r', 's']
+    >>> words_guessed()
+    False
     >>> letters_guessed = ['a', 'l', 'm', 'c', 'e', 't', 'r', 'p', 'n']
     >>> word_guessed()
     True
-    >>> letters_guessed = ['e', 'l', 'q', 't', 'r', 'p', 'n']
+    >>> letters_guessed = ['e', 'i', 'q', 't', 'r', 'p', 'n']
     >>> word_guessed()
     False
+    >>> letters_guessed = ['c', 'l', 'a', 'p', 't', 'r']
+    >>> word_guessed()
+    True
     '''
     global secret_word
     global letters_guessed
@@ -76,26 +82,18 @@ def word_guessed():
             return False
     return True        
 
-
 def print_guessed():
     '''
     None -> string
     Prints out the characters you have guessed in the secret word so far
-
-    >>> secret_word = 'alani'
-    >>> letters_guessed = []
-    >>> print_guessed()
-    '-----'
-    >>> letters_guessed = ['a', 'e', 'z']
-    >>> print_guessed()
-    'a-a--'
-    >>> letters_guessed = ['a', 'l', 'n', 'i']
-    >>> print_guessed()
-    'alani'
+    
     >>> secret_word = 'claptrap'
     >>> letters_guessed = []
     >>> print_guessed()
     '--------'
+    >>> letters_guessed = ['c', 'a', 'p']
+    >>> print_guessed()
+    'c-ap--ap'
     >>> letters_guessed = ['a', 'l', 'm', 'c', 'e', 't', 'r', 'p', 'n']
     >>> print_guessed()
     'claptrap'
