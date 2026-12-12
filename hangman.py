@@ -146,9 +146,9 @@ def play_hangman():
             else:
                 print("Letter is not the word")
                 mistakes_made += 1
-        if word_guessed():
+    if word_guessed():
             print("You won the game the word was", secret_word)
-        else:
+    else:
             print("You ran out of guesses. The word was", secret_word)
     
     #PROBLEM 2
