@@ -96,7 +96,7 @@ def print_guessed():
     >>> while len(letters_guessed) > 0:
     ...    x = letters_guessed.pop()
     >>> print_guessed()
-    '________'
+    '--------'
     >>> for letter in ['c', 'a', 'p']:
     ...    x = letters_guessed.append(letter)
     >>> print_guessed()
