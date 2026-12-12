@@ -62,14 +62,20 @@ def word_guessed():
     Returns True if the player has successfully guessed the word,
     and False otherwise.
 
-    >>> letters_guessed = ['e', 'i', 'k', 'p', 'r', 's']
-    >>> word_guessed()
-    False
-    >>> letters_guessed = ['e', 'i', 'q', 't', 'r', 'p', 'n']
+    >>> while len(letters_guessed) > 0:
+    ...   x = letters_guessed.pop()
+    >>> for letter in ['e', 'i', 'k', 'p', 'r', 's']:
+    ...   letters_guessed.append(letter)
     >>> word_guessed()
     False
     >>> while len(letters_guessed) > 0:
-    ...   letters_guessed.pop()
+    ...   x = letters_guessed.pop()
+    >>> for letter in ['e', 'i', 'q', 't', 'r', 'p', 'n']:
+    ...   letters_guessed.append(letter)
+    >>> word_guessed()
+    False
+    >>> while len(letters_guessed) > 0:
+    ...   x = letters_guessed.pop()
     >>> for letter in ['c', 'l', 'a', 'p', 't', 'r']:
     ...   letters_guessed.append(letter)
     >>> word_guessed()
@@ -88,15 +94,15 @@ def print_guessed():
     Prints out the characters you have guessed in the secret word so far
     
     >>> while len(letters_guessed) > 0:
-    ...    letters_guessed.pop()
+    ...    x = letters_guessed.pop()
     >>> print_guessed()
     '________'
     >>> for letter in ['c', 'a', 'p']:
-    ...    letters_guessed.append(letter)
+    ...    x = letters_guessed.append(letter)
     >>> print_guessed()
     'c-ap--ap'
     >>> for letter in ['l', 't', 'r']:
-    ...    letters_guessed.append(letter)
+    ...    x = letters_guessed.append(letter)
     >>> print_guessed()
     'claptrap'
     '''
