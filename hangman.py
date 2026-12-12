@@ -128,7 +128,7 @@ def play_hangman():
     # Put the mistakes_made variable here, since you'll only use it in this function
     mistakes_made = 0
     while not word_guessed() and mistakes_made < MAX_GUESSES:
-        print(MAX_GUESSES - mistakes_made, "amount of guesses left)
+        print(MAX_GUESSES - mistakes_made, "amount of guesses left")
         print(print_guessed())
         guess = input("Guess a letter:").lower()
         if guess in letters_guessed:
