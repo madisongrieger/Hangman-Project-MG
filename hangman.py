@@ -79,23 +79,23 @@ def word_guessed():
 
 def print_guessed():
     '''
-    () -> string
+    None -> string
     Prints out the characters you have guessed in the secret word so far
 
     >>> secret_word = 'alani'
     >>> letters_guessed = []
     >>> print_guessed()
-    '_____'
+    '-----'
     >>> letters_guessed = ['a', 'e', 'z']
     >>> print_guessed()
-    'a_a__'
+    'a-a--'
     >>> letters_guessed = ['a', 'l', 'n', 'i']
     >>> print_guessed()
     'alani'
     >>> secret_word = 'claptrap'
     >>> letters_guessed = []
     >>> print_guessed()
-    '________'
+    '--------'
     >>> letters_guessed = ['a', 'l', 'm', 'c', 'e', 't', 'r', 'p', 'n']
     >>> print_guessed()
     'claptrap'
@@ -107,13 +107,9 @@ def print_guessed():
         if i in letters_guessed:
             character_list.append(i)
         else:
-            character_list.append('_')
+            character_list.append('-')
     return "".join(character_list)        
-    
-    ####### YOUR CODE HERE ######
-    pass # This tells your code to skip this function; delete it when you
-         # start working on this function
-
+      
 def play_hangman():
     # Actually play the hangman game
     global secret_word
