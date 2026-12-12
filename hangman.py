@@ -91,24 +91,12 @@ def print_guessed():
     ...    letters_guessed.pop()
     >>> print_guessed()
     '________'
-    >>> for letters in ['c', 'a', 'p']:
+    >>> for letter in ['c', 'a', 'p']:
     ...    letters_guessed.append(letter)
     >>> print_guessed()
     'c-ap--ap'
     >>> for letter in ['l', 't', 'r']:
     ...    letters_guessed.append(letter)
-    >>> print_guessed()
-    'claptrap'
-    '''
-    
-    secret_word = 'claptrap'
-    >>> letters_guessed = []
-    >>> print_guessed()
-    '--------'
-    >>> letters_guessed = ['c', 'a', 'p']
-    >>> print_guessed()
-    'c-ap--ap'
-    >>> letters_guessed = ['a', 'l', 'm', 'c', 'e', 't', 'r', 'p', 'n']
     >>> print_guessed()
     'claptrap'
     '''
